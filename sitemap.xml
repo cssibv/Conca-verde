@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://conca-verde.ro/blog</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://conca-verde.ro/blog-ce-vizitezi-langa-rasnov</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -177,6 +177,12 @@
   <url>
     <loc>https://conca-verde.ro/blog-cazare-iarna-brasov-2026-2027</loc>
     <lastmod>2026-05-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://conca-verde.ro/blog-cetatea-rasnov-program-bilet</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
