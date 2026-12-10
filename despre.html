@@ -152,17 +152,25 @@
             <img src="assets/img/logo.png" alt="Conca Verde Logo" class="site-logo" width="180" height="50">
         </a>
         <nav aria-label="Navigare principală">
-            <div class="hamburger" aria-label="Deschide meniul de navigare" role="button" tabindex="0">
-                <span></span><span></span><span></span>
+        <div class="hamburger" aria-label="Deschide meniul de navigare" role="button" tabindex="0">
+            <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/"><span data-lang="ro">Acasă</span><span data-lang="en">Home</span></a></li>
+            <li><a href="/cazare"><span data-lang="ro">Cazare</span><span data-lang="en">Rooms</span></a></li>
+            <li><a href="/restaurant">Restaurant</a></li>
+            <li><a href="/evenimente"><span data-lang="ro">Evenimente</span><span data-lang="en">Events</span></a></li>
+            <li><a href="/corporate">Corporate</a></li>
+            <li><a href="/locatie-activitati"><span data-lang="ro">Locație</span><span data-lang="en">Location</span></a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/galerie"><span data-lang="ro">Galerie</span><span data-lang="en">Gallery</span></a></li>
+            <li><a href="/blog">Blog</a></li>
+            <div class="lang-switcher">
+                <button class="lang-btn active" onclick="setLang('ro')">RO</button>
+                <button class="lang-btn" onclick="setLang('en')">EN</button>
             </div>
-            <ul class="nav-list">
-                <li><a href="/cazare"><span data-lang="ro">Cazare</span><span data-lang="en">Rooms</span></a></li>
-                <li><a href="/restaurant"><span data-lang="ro">Restaurant</span><span data-lang="en">Restaurant</span></a></li>
-                <li><a href="/evenimente"><span data-lang="ro">Evenimente</span><span data-lang="en">Events</span></a></li>
-                <li><a href="/locatie-activitati"><span data-lang="ro">Locație</span><span data-lang="en">Location</span></a></li>
-                <li><a href="/blog"><span data-lang="ro">Blog</span><span data-lang="en">Blog</span></a></li>
-                <li><a href="/contact" class="btn-nav-cta"><span data-lang="ro">Contact</span><span data-lang="en">Contact</span></a></li>
-            </ul>
+            <li><a href="https://wa.me/40799597083?text=Bun%C4%83%20ziua!%20Doresc%20informa%C8%9Bii%20despre%20Conca%20Verde." target="_blank" rel="noopener noreferrer" class="btn-nav"><span data-lang="ro">Rezervă Acum</span><span data-lang="en">Book Now</span></a></li>
+        </ul>
         </nav>
     </header>
 
@@ -427,13 +435,51 @@
         </section>
     </main>
 
-    <footer style="background:var(--primary); color:#fff; padding:40px 0;">
-        <div class="container" style="text-align:center;">
-            <p>&copy; 2026 Complex Turistic Conca Verde · DN 73A km 5,5, Râșnov, Brașov · 0799 597 083</p>
-            <p><a href="/" style="color:var(--gold);">Acasă</a> · <a href="/cazare" style="color:var(--gold);">Cazare</a> · <a href="/restaurant" style="color:var(--gold);">Restaurant</a> · <a href="/evenimente" style="color:var(--gold);">Evenimente</a> · <a href="/contact" style="color:var(--gold);">Contact</a></p>
+    <footer>
+        <div class="container grid-footer">
+            <div class="footer-col">
+                <img src="assets/img/logo.png" alt="Conca Verde Logo" style="height: 60px; margin-bottom: 12px;" width="160" height="60" loading="lazy">
+                <p>Complex turistic cu pensiune, restaurant și sală de evenimente în Cheile Râșnoavei, Râșnov. La 18 km de Brașov, 20 km de Bran.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100057072535199" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.instagram.com/conca.verde/" target="_blank" rel="noopener">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Navigare</h4>
+                <ul>
+                    <li><a href="/cazare">Cazare &amp; Tarife</a></li>
+                    <li><a href="/restaurant">Restaurant</a></li>
+                    <li><a href="/evenimente">Evenimente Private</a></li>
+                    <li><a href="/corporate">Corporate</a></li>
+                    <li><a href="/locatie-activitati">Locație &amp; Activități</a></li>
+                    <li><a href="/galerie">Galerie Foto</a></li>
+                    <li><a href="/nunta">Nuntă în Natură</a></li>
+                    <li><a href="/despre"><span data-lang="ro">Despre Noi</span><span data-lang="en">About Us</span></a></li>
+                    <li><a href="/blog"><strong>Blog</strong></a></li>
+                    <li style="margin-top:10px; padding-top:10px; border-top:1px solid rgba(255,255,255,0.1);"><a href="/pachet-weekend-romantic">Weekend Romantic</a></li>
+                    <li><a href="/pachet-teambuilding">Teambuilding Corporate</a></li>
+                    <li><a href="/pachet-early-booking">Early Booking -15%</a></li>
+                    <li style="margin-top:10px; padding-top:10px; border-top:1px solid rgba(255,255,255,0.1);"><a href="/politica-confidentialitate">Politica de Confidențialitate</a></li>
+                    <li><a href="/termeni">Termeni și Condiții</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Locații deservite</h4>
+                <p style="font-size:0.85rem; line-height:1.8; color:#aaa;">Râșnov · Brașov · Bran · Poiana Brașov · Predeal · Zărnești · Sinaia · Bușteni · Azuga · Făgăraș · Sibiu · Valea Prahovei · București · Ploiești</p>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Contact</h4>
+                <p>📍 Cheile Râșnoavei, DN 73A, Km 55, Râșnov</p>
+                <p>📞 <a href="tel:+40799597083" style="color:#c5a059;">0799 597 083</a></p>
+                <p>📞 <a href="tel:+40733228872" style="color:#c5a059;">0733 228 872</a></p>
+                <p>✉️ <a href="mailto:receptie@conca-verde.ro" style="color:#c5a059;">receptie@conca-verde.ro</a></p>
+                <p class="highlight-gold">Program Recepție: Non-Stop</p>
+            </div>
         </div>
+        <div class="copyright" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;"><span>Vrei un site ca acesta? <a href="https://smart-web.ro" target="_blank" rel="noopener" style="color:var(--gold); font-weight:600;">Site realizat de Smart Web</a></span><span>&copy; 2026 Complex Turistic Conca Verde. Toate drepturile rezervate.</span></div>
     </footer>
 
-    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/script.js" onload="window.__menuReady=true;" defer></script>
 </body>
 </html>
