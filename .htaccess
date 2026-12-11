@@ -45,6 +45,7 @@ RewriteCond %{HTTP_HOST} ^www\.conca-verde\.ro$ [NC]
 RewriteRule ^(.*)$ https://conca-verde.ro/$1 [L,R=301]
 # old package URL known by Google
 RewriteRule ^pachet-romantic-weekend/?$ /pachet-weekend-romantic [L,R=301]
+RewriteRule ^blog-cetatea-rasnov-program-bilet(\.html)?/?$ /blog-unde-mananci-si-te-cazezi-langa-cetatea-rasnov [L,R=301]
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
